@@ -55,4 +55,3 @@ Sembilan pengujian fitur mencakup enam skenario wajib, penetapan pemilik dan sta
 - `database/migrations`, `database/seeders/DatabaseSeeder.php`.
 - `resources/views`: layout, login, daftar, form buat, detail, dan form keputusan.
 - `tests/Feature/PermintaanTest.php`.
-- `docs/laporan.pdf`: laporan UAS maksimal dua halaman.
